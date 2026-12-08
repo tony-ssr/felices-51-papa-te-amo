@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+  <g stroke="#4A2C16" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Blue (gato amarillo mayor) -->
+    <path d="M36 168 Q14 148 26 126 Q38 118 46 142" fill="#F6C86E"/>
+    <ellipse cx="88" cy="156" rx="46" ry="44" fill="#F6C86E"/>
+    <polygon points="50,82 58,44 84,68" fill="#F6C86E"/>
+    <polygon points="124,82 116,44 92,68" fill="#F6C86E"/>
+    <ellipse cx="88" cy="102" rx="44" ry="38" fill="#F6C86E"/>
+    <!-- Aurora (gatita bebe naranja-amarilla) -->
+    <path d="M196 184 Q218 168 212 150 Q200 144 192 164" fill="#FFAF5F"/>
+    <ellipse cx="164" cy="172" rx="34" ry="30" fill="#FFAF5F"/>
+    <polygon points="136,120 142,92 160,110" fill="#FFAF5F"/>
+    <polygon points="192,120 186,92 168,110" fill="#FFAF5F"/>
+    <ellipse cx="164" cy="136" rx="32" ry="27" fill="#FFAF5F"/>
+  </g>
+  <!-- Rayitas Blue -->
+  <path d="M88 66 L88 78 M76 69 L80 79 M100 69 L96 79" stroke="#D9943B" stroke-width="4" stroke-linecap="round"/>
+  <ellipse cx="88" cy="112" rx="18" ry="13" fill="#FFFDF5"/>
+  <path d="M68 98 Q74 91 80 98 M96 98 Q102 91 108 98" fill="none" stroke="#4A2C16" stroke-width="4" stroke-linecap="round"/>
+  <ellipse cx="64" cy="108" rx="7" ry="4" fill="#F28FA4" opacity="0.8"/>
+  <ellipse cx="112" cy="108" rx="7" ry="4" fill="#F28FA4" opacity="0.8"/>
+  <path d="M82 112 Q88 118 94 112" fill="none" stroke="#4A2C16" stroke-width="3.2" stroke-linecap="round"/>
+  <!-- Lazo Aurora y carita -->
+  <path d="M148 160 Q164 167 180 160" fill="none" stroke="#F28FA4" stroke-width="6"/>
+  <circle cx="152" cy="133" r="5.5" fill="#4A2C16"/>
+  <circle cx="176" cy="133" r="5.5" fill="#4A2C16"/>
+  <circle cx="150" cy="131" r="2" fill="#FFFFFF"/>
+  <circle cx="174" cy="131" r="2" fill="#FFFFFF"/>
+  <ellipse cx="144" cy="143" rx="6" ry="3.5" fill="#F28FA4"/>
+  <ellipse cx="184" cy="143" rx="6" ry="3.5" fill="#F28FA4"/>
+  <path d="M159 144 Q164 150 169 144" fill="none" stroke="#4A2C16" stroke-width="3" stroke-linecap="round"/>
+  <path d="M132 52 C132 45 122 45 122 52 C122 58 132 64 132 64 C132 64 142 58 142 52 C142 45 132 45 132 52 Z" fill="#F28FA4" stroke="#4A2C16" stroke-width="2.5"/>
+</svg>

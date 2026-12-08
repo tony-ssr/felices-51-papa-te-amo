@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+  <g stroke="#4A2C16" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Brazo saludando -->
+    <path d="M76 146 Q46 124 44 96" fill="none" stroke="#2D2A2E" stroke-width="18"/>
+    <circle cx="44" cy="90" r="11" fill="#F2B892"/>
+    <!-- Hoodie negro y beige -->
+    <path d="M76 140 Q120 128 164 140 L172 204 L68 204 Z" fill="#2D2A2E"/>
+    <path d="M126 140 L158 140 L164 184 L132 184 Z" fill="#E8DCC2"/>
+    <ellipse cx="166" cy="164" rx="12" ry="11" fill="#F2B892"/>
+    <!-- Cabeza -->
+    <ellipse cx="120" cy="88" rx="45" ry="42" fill="#F2B892"/>
+    <!-- Cabello ondulado con flequillo -->
+    <path d="M72 82 Q70 36 120 36 Q170 36 168 82 Q154 66 138 76 Q124 64 110 76 Q92 64 72 82 Z" fill="#231D1A"/>
+  </g>
+  <!-- Gafas rectangulares negras -->
+  <rect x="83" y="79" width="32" height="21" rx="5" fill="#FFFDF5" fill-opacity="0.35" stroke="#1E1916" stroke-width="4.2"/>
+  <rect x="125" y="79" width="32" height="21" rx="5" fill="#FFFDF5" fill-opacity="0.35" stroke="#1E1916" stroke-width="4.2"/>
+  <line x1="115" y1="88" x2="125" y2="88" stroke="#1E1916" stroke-width="4.2"/>
+  <circle cx="99" cy="89" r="5" fill="#4A2C16"/>
+  <circle cx="141" cy="89" r="5" fill="#4A2C16"/>
+  <ellipse cx="86" cy="105" rx="7" ry="4" fill="#F28FA4" opacity="0.8"/>
+  <ellipse cx="154" cy="105" rx="7" ry="4" fill="#F28FA4" opacity="0.8"/>
+  <path d="M110 109 Q120 118 130 109" fill="none" stroke="#4A2C16" stroke-width="3.6" stroke-linecap="round"/>
+  <!-- Corazon dorado -->
+  <path d="M188 122 C188 113 174 113 174 123 C174 132 188 140 188 140 C188 140 202 132 202 123 C202 113 188 113 188 122 Z" fill="#F4C95D" stroke="#4A2C16" stroke-width="3.2"/>
+</svg>

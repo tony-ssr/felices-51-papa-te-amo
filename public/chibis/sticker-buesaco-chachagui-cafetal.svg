@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+  <circle cx="120" cy="120" r="102" fill="#FFFDF5" stroke="#4A2C16" stroke-width="5"/>
+  <path d="M26 146 Q80 94 140 138 Q182 104 214 146 A102 102 0 0 1 26 146 Z" fill="#4CA973" stroke="#4A2C16" stroke-width="4"/>
+  <path d="M44 176 Q120 132 196 176 A102 102 0 0 1 44 176 Z" fill="#2E7D52" stroke="#4A2C16" stroke-width="4"/>
+  <!-- Rama de cafe con cerezas -->
+  <path d="M120 186 Q120 108 124 68" fill="none" stroke="#6B4423" stroke-width="6" stroke-linecap="round"/>
+  <ellipse cx="94" cy="112" rx="22" ry="10" transform="rotate(-24 94 112)" fill="#7ED39B" stroke="#4A2C16" stroke-width="3.5"/>
+  <ellipse cx="148" cy="100" rx="22" ry="10" transform="rotate(24 148 100)" fill="#7ED39B" stroke="#4A2C16" stroke-width="3.5"/>
+  <circle cx="106" cy="136" r="11" fill="#D9534F" stroke="#4A2C16" stroke-width="3.5"/>
+  <circle cx="132" cy="132" r="11" fill="#D9534F" stroke="#4A2C16" stroke-width="3.5"/>
+  <circle cx="120" cy="84" r="10" fill="#D9534F" stroke="#4A2C16" stroke-width="3.5"/>
+  <circle cx="172" cy="60" r="14" fill="#FFE07D" stroke="#4A2C16" stroke-width="3.5"/>
+</svg>

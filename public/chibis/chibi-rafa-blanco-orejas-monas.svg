@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+  <g stroke="#4A2C16" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Colita feliz -->
+    <path d="M174 164 Q205 145 196 125 Q186 116 176 135" fill="#FFFFFF"/>
+    <!-- Cuerpo blanco -->
+    <ellipse cx="122" cy="168" rx="52" ry="42" fill="#FFFFFF"/>
+    <!-- Patitas -->
+    <ellipse cx="92" cy="202" rx="16" ry="11" fill="#FFFFFF"/>
+    <ellipse cx="148" cy="202" rx="16" ry="11" fill="#FFFFFF"/>
+    <!-- Collar verde finca -->
+    <path d="M88 140 Q120 156 154 140" fill="none" stroke="#4CA973" stroke-width="9"/>
+    <circle cx="121" cy="153" r="8" fill="#F4C95D"/>
+    <!-- Cabeza blanca -->
+    <ellipse cx="120" cy="96" rx="56" ry="48" fill="#FFFFFF"/>
+    <!-- Orejitas monas (dorado clarito) -->
+    <path d="M72 74 Q42 82 48 122 Q56 134 74 114 Z" fill="#F2CA74"/>
+    <path d="M168 74 Q198 82 192 122 Q184 134 166 114 Z" fill="#F2CA74"/>
+  </g>
+  <!-- Mejillas y cara -->
+  <ellipse cx="86" cy="108" rx="9" ry="5.5" fill="#F28FA4" opacity="0.8"/>
+  <ellipse cx="154" cy="108" rx="9" ry="5.5" fill="#F28FA4" opacity="0.8"/>
+  <circle cx="96" cy="92" r="7.5" fill="#4A2C16"/>
+  <circle cx="144" cy="92" r="7.5" fill="#4A2C16"/>
+  <circle cx="93.5" cy="89.5" r="2.6" fill="#FFFFFF"/>
+  <circle cx="141.5" cy="89.5" r="2.6" fill="#FFFFFF"/>
+  <ellipse cx="120" cy="104" rx="8" ry="5.5" fill="#4A2C16"/>
+  <path d="M108 114 Q114 122 120 113 Q126 122 132 114" fill="none" stroke="#4A2C16" stroke-width="4" stroke-linecap="round"/>
+  <path d="M115 117 Q120 130 125 117 Z" fill="#F28FA4" stroke="#4A2C16" stroke-width="2.5"/>
+  <!-- Corazoncito -->
+  <path d="M188 46 C188 38 176 38 176 47 C176 55 188 62 188 62 C188 62 200 55 200 47 C200 38 188 38 188 46 Z" fill="#F28FA4" stroke="#4A2C16" stroke-width="3"/>
+</svg>

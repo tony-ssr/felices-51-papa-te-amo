@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+  <g stroke="#4A2C16" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Hojas verdes -->
+    <ellipse cx="74" cy="160" rx="34" ry="15" transform="rotate(-30 74 160)" fill="#4CA973"/>
+    <ellipse cx="166" cy="160" rx="34" ry="15" transform="rotate(30 166 160)" fill="#4CA973"/>
+    <!-- Orquidea andina -->
+    <ellipse cx="120" cy="76" rx="22" ry="30" fill="#F28FA4"/>
+    <ellipse cx="82" cy="114" rx="28" ry="20" fill="#FAD0D8"/>
+    <ellipse cx="158" cy="114" rx="28" ry="20" fill="#FAD0D8"/>
+    <ellipse cx="120" cy="146" rx="26" ry="22" fill="#D96B98"/>
+    <circle cx="120" cy="116" r="16" fill="#FFE07D"/>
+  </g>
+  <circle cx="114" cy="114" r="3" fill="#4A2C16"/>
+  <circle cx="126" cy="114" r="3" fill="#4A2C16"/>
+  <path d="M115 121 Q120 125 125 121" fill="none" stroke="#4A2C16" stroke-width="2.5"/>
+  <!-- Mariposita -->
+  <ellipse cx="184" cy="64" rx="12" ry="9" fill="#63B4D1" stroke="#4A2C16" stroke-width="3"/>
+  <ellipse cx="198" cy="72" rx="10" ry="7" fill="#FFE07D" stroke="#4A2C16" stroke-width="3"/>
+</svg>

@@ -1,0 +1,223 @@
+@import "tailwindcss";
+@import "swiper/css";
+@import "swiper/css/navigation";
+@import "swiper/css/pagination";
+@import "swiper/css/effect-fade";
+
+@theme {
+  --font-display: "Fredoka", ui-rounded, system-ui, sans-serif;
+  --font-body: "Quicksand", system-ui, sans-serif;
+  --font-hand: "Caveat", cursive;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-body);
+  }
+
+  body.custom-leaf-cursor-active,
+  body.custom-leaf-cursor-active * {
+    cursor: none !important;
+  }
+}
+
+.kawaii-card {
+  border: 2.5px solid #6B4423;
+  box-shadow: 0 6px 0 #6B4423, 0 14px 28px rgba(107, 68, 35, 0.14);
+}
+
+.kawaii-btn {
+  border: 2.5px solid #6B4423;
+  box-shadow: 0 4px 0 #6B4423;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.kawaii-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 0 #6B4423;
+}
+
+.kawaii-btn:active {
+  transform: translateY(2px);
+  box-shadow: 0 2px 0 #6B4423;
+}
+
+.sticker-shadow {
+  filter: drop-shadow(0 6px 10px rgba(74, 44, 22, 0.22));
+}
+
+.bg-paper-letter {
+  background-color: #FFFDF7;
+  background-image: linear-gradient(rgba(196, 154, 108, 0.24) 1px, transparent 1px);
+  background-size: 100% 34px;
+}
+
+@keyframes marquee {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes marquee-reverse {
+  0% {
+    transform: translateX(-50%);
+  }
+  100% {
+    transform: translateX(0%);
+  }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marquee 34s linear infinite;
+}
+
+.animate-marquee-reverse {
+  display: flex;
+  width: max-content;
+  animation: marquee-reverse 38s linear infinite;
+}
+
+@keyframes ken-burns-slow {
+  0% {
+    transform: scale(1.02) translate3d(0, 0, 0);
+  }
+  50% {
+    transform: scale(1.1) translate3d(-1.4%, -1%, 0);
+  }
+  100% {
+    transform: scale(1.02) translate3d(0, 0, 0);
+  }
+}
+
+.animate-ken-burns {
+  animation: ken-burns-slow 26s ease-in-out infinite;
+}
+
+@keyframes cloud-drift {
+  0% {
+    transform: translateX(-8%) translateY(0);
+  }
+  50% {
+    transform: translateX(8%) translateY(-6px);
+  }
+  100% {
+    transform: translateX(-8%) translateY(0);
+  }
+}
+
+.animate-cloud-drift {
+  animation: cloud-drift 22s ease-in-out infinite;
+}
+
+@keyframes water-shimmer {
+  0%,
+  100% {
+    opacity: 0.22;
+    transform: translateX(-3%) scaleY(1);
+  }
+  50% {
+    opacity: 0.48;
+    transform: translateX(3%) scaleY(1.04);
+  }
+}
+
+.animate-water-shimmer {
+  animation: water-shimmer 7s ease-in-out infinite;
+}
+
+@keyframes sunbeam-pulse {
+  0%,
+  100% {
+    opacity: 0.35;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.65;
+    transform: scale(1.06);
+  }
+}
+
+.animate-sunbeam {
+  animation: sunbeam-pulse 8s ease-in-out infinite;
+}
+
+@keyframes float-gentle {
+  0%,
+  100% {
+    transform: translateY(0px) rotate(-1deg);
+  }
+  50% {
+    transform: translateY(-8px) rotate(1.5deg);
+  }
+}
+
+.animate-float-gentle {
+  animation: float-gentle 4.5s ease-in-out infinite;
+}
+
+@keyframes spin-vinyl {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-spin-vinyl {
+  animation: spin-vinyl 6s linear infinite;
+}
+
+.animate-spin-vinyl-paused {
+  animation: spin-vinyl 6s linear infinite;
+  animation-play-state: paused;
+}
+
+/* Custom Swiper overrides for Nariño warm aesthetic */
+.swiper-button-next,
+.swiper-button-prev {
+  color: #4A2C16 !important;
+  background: rgba(255, 253, 245, 0.9);
+  border: 2px solid #6B4423;
+  width: 40px !important;
+  height: 40px !important;
+  border-radius: 9999px;
+  box-shadow: 0 3px 0 #6B4423;
+}
+
+.swiper-button-next::after,
+.swiper-button-prev::after {
+  font-size: 15px !important;
+  font-weight: 800;
+}
+
+.swiper-pagination-bullet {
+  background: #8B572A !important;
+  opacity: 0.35 !important;
+}
+
+.swiper-pagination-bullet-active {
+  background: #F4C95D !important;
+  border: 1.5px solid #4A2C16;
+  opacity: 1 !important;
+  transform: scale(1.2);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-marquee,
+  .animate-marquee-reverse,
+  .animate-ken-burns,
+  .animate-cloud-drift,
+  .animate-water-shimmer,
+  .animate-sunbeam,
+  .animate-float-gentle,
+  .animate-spin-vinyl {
+    animation: none !important;
+  }
+}
