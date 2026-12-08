@@ -16,7 +16,7 @@ export const SONGS: SongItem[] = [
     "src": "/musica/01-mi-viejo-piero.mp3",
     "cover": "/musica/portadas/01-mi-viejo-piero.webp",
     "duration": 198.0,
-    "dedication": "Cada vez que suena esta canción te veo caminando con tu nobleza de siempre, mi viejo querido."
+    "dedication": "Cada vez que empieza esta canción te imagino caminando firme con tu nobleza de siempre, mi viejo lindo."
   },
   {
     "id": 2,
@@ -25,7 +25,7 @@ export const SONGS: SongItem[] = [
     "src": "/musica/02-ese-que-me-dio-la-vida-alejandro-sanz.mp3",
     "cover": "/musica/portadas/02-ese-que-me-dio-la-vida-alejandro-sanz.webp",
     "duration": 240.1,
-    "dedication": "Para agradecerte por darme la vida y por cuidarla con tanto ejemplo."
+    "dedication": "Gracias por darme la vida, pa, y por enseñarme con hechos cómo se vive derecho."
   },
   {
     "id": 3,
@@ -34,7 +34,7 @@ export const SONGS: SongItem[] = [
     "src": "/musica/03-tu-sangre-en-mi-cuerpo-angela-aguilar-pepe-aguilar.mp3",
     "cover": "/musica/portadas/03-tu-sangre-en-mi-cuerpo-angela-aguilar-pepe-aguilar.webp",
     "duration": 238.1,
-    "dedication": "Llevo tu sangre y tus enseñanzas con el orgullo más grande de mi vida."
+    "dedication": "Llevo tu sangre y tus enseñanzas con el orgullo más grande del mundo."
   },
   {
     "id": 4,
@@ -43,7 +43,7 @@ export const SONGS: SongItem[] = [
     "src": "/musica/04-que-falta-me-hace-mi-padre-antonio-aguilar.mp3",
     "cover": "/musica/portadas/04-que-falta-me-hace-mi-padre-antonio-aguilar.webp",
     "duration": 181.9,
-    "dedication": "Porque cuando pienso en lo importante que eres para mí, solo le pido a Dios tenerte muchos años más."
+    "dedication": "Solo escucharla me recuerda cuánto te necesito sano y cerquita de mí por muchos años más."
   },
   {
     "id": 5,
@@ -52,7 +52,7 @@ export const SONGS: SongItem[] = [
     "src": "/musica/05-quizas-enrique-iglesias.mp3",
     "cover": "/musica/portadas/05-quizas-enrique-iglesias.webp",
     "duration": 251.1,
-    "dedication": "Aunque a veces no diga todo en voz alta, siempre pienso en ti y en lo mucho que te quiero."
+    "dedication": "Aunque a veces no te diga todo lo que siento en voz alta, siempre estás en mi cabeza y en mi corazón."
   },
   {
     "id": 6,
@@ -61,7 +61,7 @@ export const SONGS: SongItem[] = [
     "src": "/musica/06-amigo-roberto-carlos.mp3",
     "cover": "/musica/portadas/06-amigo-roberto-carlos.webp",
     "duration": 206.9,
-    "dedication": "Más que mi padre, has sido mi mejor amigo en los días buenos y en los difíciles."
+    "dedication": "Más que mi papá, tú has sido mi mejor amigo en las buenas y en las duras."
   },
   {
     "id": 7,
@@ -70,7 +70,7 @@ export const SONGS: SongItem[] = [
     "src": "/musica/07-el-hombre-que-mas-te-amo-vicente-fernandez.mp3",
     "cover": "/musica/portadas/07-el-hombre-que-mas-te-amo-vicente-fernandez.webp",
     "duration": 196.5,
-    "dedication": "Porque en tu corazón noble cabe un amor gigante para toda nuestra casa."
+    "dedication": "Porque en tu pecho noble cabe un amor gigante para mi mamá, la Sara, mi abuelita y para mí."
   },
   {
     "id": 8,
@@ -79,7 +79,7 @@ export const SONGS: SongItem[] = [
     "src": "/musica/08-algo-le-pasa-a-mi-heroe-cancion-a-mi-papa-victor-manuelle.mp3",
     "cover": "/musica/portadas/08-algo-le-pasa-a-mi-heroe-cancion-a-mi-papa-victor-manuelle.webp",
     "duration": 278.8,
-    "dedication": "Para mí eres mi héroe de verdad, incluso en los días en que el cansancio se nota."
+    "dedication": "Para mí eres mi héroe de carne y hueso, incluso los días en que el cansancio se te nota."
   },
   {
     "id": 9,
@@ -88,7 +88,7 @@ export const SONGS: SongItem[] = [
     "src": "/musica/09-a-mi-padre-jose-luis-perales.mp3",
     "cover": "/musica/portadas/09-a-mi-padre-jose-luis-perales.webp",
     "duration": 287.1,
-    "dedication": "Un abrazo hecho canción para el hombre recto que me enseñó a caminar derecho."
+    "dedication": "Un abrazo largo hecho canción para el hombre que me enseñó a no creerme ni más ni menos que nadie."
   },
   {
     "id": 10,
@@ -97,7 +97,7 @@ export const SONGS: SongItem[] = [
     "src": "/musica/10-padre-mio-javier-solis.mp3",
     "cover": "/musica/portadas/10-padre-mio-javier-solis.webp",
     "duration": 174.1,
-    "dedication": "Con todo el respeto y el cariño de un hijo que admira tu historia entera."
+    "dedication": "Con todo el respeto y el cariño de un hijo que admira hasta el último esfuerzo de tu historia."
   },
   {
     "id": 11,
@@ -106,7 +106,7 @@ export const SONGS: SongItem[] = [
     "src": "/musica/11-padre-mio-christine-d-clario.mp3",
     "cover": "/musica/portadas/11-padre-mio-christine-d-clario.webp",
     "duration": 269.2,
-    "dedication": "Una oración agradecida pidiendo que siempre estés cubierto de salud y bendiciones."
+    "dedication": "Una oración bonita pidiendo que Dios te llene de salud, calma y bendiciones."
   },
   {
     "id": 12,
@@ -115,7 +115,7 @@ export const SONGS: SongItem[] = [
     "src": "/musica/12-padre-mio-julio-jaramillo.mp3",
     "cover": "/musica/portadas/12-padre-mio-julio-jaramillo.webp",
     "duration": 158.4,
-    "dedication": "De esas melodías que tocan la fibra en nuestra tierra nariñense."
+    "dedication": "De esas melodías que llegan hondo en nuestra tierra nariñense cuando uno piensa en el viejo."
   },
   {
     "id": 13,
@@ -124,7 +124,7 @@ export const SONGS: SongItem[] = [
     "src": "/musica/13-a-mi-papa-tito-rojas.mp3",
     "cover": "/musica/portadas/13-a-mi-papa-tito-rojas.webp",
     "duration": 246.5,
-    "dedication": "Con alegría y sentimiento para celebrar tus 51 años como te mereces."
+    "dedication": "Con alegría y sabor para celebrar tus 51 años como te lo mereces, pa."
   },
   {
     "id": 14,
@@ -133,7 +133,7 @@ export const SONGS: SongItem[] = [
     "src": "/musica/14-a-mi-papa-diomedes-diaz-colacho-mendoza.mp3",
     "cover": "/musica/portadas/14-a-mi-papa-diomedes-diaz-colacho-mendoza.webp",
     "duration": 234.7,
-    "dedication": "Un vallenato sentido de corazón colombiano para honrar tu vida."
+    "dedication": "Un vallenato sentido para recordar lo grande que eres para nuestra casa."
   },
   {
     "id": 15,
@@ -142,7 +142,7 @@ export const SONGS: SongItem[] = [
     "src": "/musica/15-mi-querido-mi-viejo-mi-amigo-meu-querido-meu-velho-meu-amigo-roberto.mp3",
     "cover": "/musica/portadas/15-mi-querido-mi-viejo-mi-amigo-meu-querido-meu-velho-meu-amigo-roberto.webp",
     "duration": 208.8,
-    "dedication": "Tres palabras que resumen exactamente lo que eres para mí: querido, mi viejo y mi amigo."
+    "dedication": "Tres palabras que te describen completico: mi querido, mi viejo, mi amigo."
   },
   {
     "id": 16,
@@ -151,7 +151,7 @@ export const SONGS: SongItem[] = [
     "src": "/musica/16-mi-padre-mocedades.mp3",
     "cover": "/musica/portadas/16-mi-padre-mocedades.webp",
     "duration": 183.9,
-    "dedication": "Un recuerdo suave de tu voz, tus consejos y tu paz en la casa."
+    "dedication": "Para recordar tus consejos tranquilos tomando un buen tinto en el corredor."
   },
   {
     "id": 17,
@@ -160,7 +160,7 @@ export const SONGS: SongItem[] = [
     "src": "/musica/17-cuando-yo-queria-ser-grande-alejandro-fernandez.mp3",
     "cover": "/musica/portadas/17-cuando-yo-queria-ser-grande-alejandro-fernandez.webp",
     "duration": 222.6,
-    "dedication": "Cuando era niño quería crecer rápido; hoy grande entiendo que todo lo bueno lo aprendí de ti."
+    "dedication": "De pelado quería crecer rápido; hoy ya grande entiendo que todo lo bueno lo aprendí de ti."
   },
   {
     "id": 18,
@@ -169,7 +169,7 @@ export const SONGS: SongItem[] = [
     "src": "/musica/18-la-meta-de-mi-viaje-laura-pausini.mp3",
     "cover": "/musica/portadas/18-la-meta-de-mi-viaje-laura-pausini.webp",
     "duration": 229.6,
-    "dedication": "Cada meta que alcanzo, como mi grado, tiene sentido porque te veo sonreír orgulloso."
+    "dedication": "Cada meta que logro, como mi grado de ingeniero, tiene sentido cuando te veo sonreír orgulloso."
   },
   {
     "id": 19,
@@ -178,7 +178,7 @@ export const SONGS: SongItem[] = [
     "src": "/musica/19-a-mi-papa-tego-calderon.mp3",
     "cover": "/musica/portadas/19-a-mi-papa-tego-calderon.webp",
     "duration": 204.7,
-    "dedication": "Directo, honesto y sin rodeos: gracias por nunca dejarnos solos."
+    "dedication": "Directo y sin rodeos: gracias por guerreártela siempre por nosotros, papá."
   },
   {
     "id": 20,
@@ -187,7 +187,7 @@ export const SONGS: SongItem[] = [
     "src": "/musica/20-pero-a-tu-lado-los-secretos.mp3",
     "cover": "/musica/portadas/20-pero-a-tu-lado-los-secretos.webp",
     "duration": 194.1,
-    "dedication": "Porque cualquier camino se vuelve más liviano cuando estás a nuestro lado."
+    "dedication": "Cualquier camino empinado se vuelve más liviano cuando caminas a nuestro lado."
   },
   {
     "id": 21,
@@ -196,7 +196,7 @@ export const SONGS: SongItem[] = [
     "src": "/musica/21-el-reloj-cucu-mana.mp3",
     "cover": "/musica/portadas/21-el-reloj-cucu-mana.webp",
     "duration": 301.2,
-    "dedication": "Para recordar que cada minuto contigo en familia es un tesoro que vale oro."
+    "dedication": "Para recordar que cada hora contigo y con la familia vale más que todo el oro del mundo."
   },
   {
     "id": 22,
@@ -205,7 +205,7 @@ export const SONGS: SongItem[] = [
     "src": "/musica/22-pare-joan-manuel-serrat.mp3",
     "cover": "/musica/portadas/22-pare-joan-manuel-serrat.webp",
     "duration": 305.3,
-    "dedication": "Un homenaje a tu amor por el campo, el agua limpia y la naturaleza de Nariño."
+    "dedication": "Un guiño a tu respeto por el campo, el agua de los nacederos y nuestra naturaleza."
   },
   {
     "id": 23,
@@ -214,7 +214,7 @@ export const SONGS: SongItem[] = [
     "src": "/musica/23-a-mi-manera-tema-remasterizado-vicente-fernandez.mp3",
     "cover": "/musica/portadas/23-a-mi-manera-tema-remasterizado-vicente-fernandez.webp",
     "duration": 216.2,
-    "dedication": "Porque has vivido con dignidad, humildad y frente en alto sin rendirte jamás."
+    "dedication": "Porque has vivido con la frente en alto, humildad y dignidad sin rendirte nunca."
   },
   {
     "id": 24,
@@ -223,7 +223,7 @@ export const SONGS: SongItem[] = [
     "src": "/musica/24-el-privilegio-de-amar-mijares-lucero-mijares.mp3",
     "cover": "/musica/portadas/24-el-privilegio-de-amar-mijares-lucero-mijares.webp",
     "duration": 235.7,
-    "dedication": "El privilegio de haber crecido viendo el amor tuyo y de mi mamá en nuestro hogar."
+    "dedication": "El privilegio tan grande que tuvimos la Sara y yo de crecer viendo el amor tuyo y de mi mamá."
   },
   {
     "id": 25,
@@ -232,7 +232,7 @@ export const SONGS: SongItem[] = [
     "src": "/musica/25-gracias-a-ti-carlos-rivera.mp3",
     "cover": "/musica/portadas/25-gracias-a-ti-carlos-rivera.webp",
     "duration": 225.7,
-    "dedication": "Dos palabras cortas que no alcanzan para todo lo que me diste: gracias a ti."
+    "dedication": "Dos palabras sencillas que no alcanzan para todo lo que me diste: gracias a ti, viejo."
   },
   {
     "id": 26,
@@ -241,7 +241,7 @@ export const SONGS: SongItem[] = [
     "src": "/musica/26-mi-padre-lope-balaguer.mp3",
     "cover": "/musica/portadas/26-mi-padre-lope-balaguer.webp",
     "duration": 262.0,
-    "dedication": "Un clásico lleno de respeto para el hombre más ejemplar que conozco."
+    "dedication": "Un clásico lleno de respeto para el mejor papá del planeta."
   },
   {
     "id": 27,
@@ -250,7 +250,7 @@ export const SONGS: SongItem[] = [
     "src": "/musica/27-padre-nuestro-los-fabulosos-cadillacs.mp3",
     "cover": "/musica/portadas/27-padre-nuestro-los-fabulosos-cadillacs.webp",
     "duration": 272.6,
-    "dedication": "Para acompañarnos con fuerza y alegría en esta celebración."
+    "dedication": "Para subirle el ánimo y celebrar en grande que cumples 51 años rodeado de amor."
   },
   {
     "id": 28,
@@ -259,7 +259,7 @@ export const SONGS: SongItem[] = [
     "src": "/musica/28-golpes-en-el-corazon-los-tigres-del-norte-paulina-rubio.mp3",
     "cover": "/musica/portadas/28-golpes-en-el-corazon-los-tigres-del-norte-paulina-rubio.webp",
     "duration": 258.0,
-    "dedication": "De las canciones que se cantan con sentimiento en nuestras reuniones."
+    "dedication": "De esas canciones que se cantan a todo pulmón cuando nos reunimos en familia."
   },
   {
     "id": 29,
@@ -268,6 +268,6 @@ export const SONGS: SongItem[] = [
     "src": "/musica/29-gracias-a-ti-wisin-yandel.mp3",
     "cover": "/musica/portadas/29-gracias-a-ti-wisin-yandel.webp",
     "duration": 234.7,
-    "dedication": "Cerrando la lista con toda la gratitud de tu hijo mayor por estos 51 años."
+    "dedication": "Cerrando esta serenata de 29 canciones con un te amo gigante de tu hijo mayor."
   }
 ];

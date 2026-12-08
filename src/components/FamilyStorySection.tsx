@@ -25,15 +25,14 @@ export function FamilyStorySection() {
             De Juanambú a Chachagüí
           </span>
           <h2 className="mt-3 font-display text-3xl font-bold text-[#4A2C16] sm:text-5xl">
-            Tu Historia, Nuestro Orgullo
+            Tu Camino, Viejo Lindo
           </h2>
           <p className="mx-auto mt-2 max-w-2xl text-sm font-semibold text-[#5C3A21] sm:text-base">
-            Cada etapa de tus 51 años habla de esfuerzo limpio, humildad y un amor gigante
-            por nuestra casa.
+            Conociendo todo lo que te tocó luchar desde niño, pa, cada paso tuyo hasta
+            hoy nos llena el pecho de puro orgullo.
           </p>
         </div>
 
-        {/* Línea de tiempo */}
         <div className="relative mt-12 space-y-8 before:absolute before:bottom-4 before:left-5 before:top-4 before:w-1 before:rounded-full before:bg-[#6B4423]/45 md:before:left-1/2 md:before:-translate-x-1/2">
           {STORY_CHAPTERS.map((ch, idx) => {
             const isLeft = idx % 2 === 0;
@@ -90,32 +89,12 @@ export function FamilyStorySection() {
           })}
         </div>
 
-        {/* Stickers de la región de Nariño */}
         <div className="mt-12 flex flex-wrap items-center justify-center gap-6">
-          <InteractiveSticker
-            sticker={STICKERS.buesacoChachagui}
-            imgClassName="h-20 w-20"
-            bubbleAlign="left"
-            labelHint="Buesaco y Chachagüí"
-          />
-          <InteractiveSticker
-            sticker={STICKERS.tablonMesas}
-            imgClassName="h-20 w-20"
-            bubbleAlign="center"
-            labelHint="El Tablón y Las Mesas"
-          />
-          <InteractiveSticker
-            sticker={STICKERS.abuelaEvelia}
-            imgClassName="h-20 w-20"
-            bubbleAlign="center"
-            labelHint="Abuelita Evelia"
-          />
-          <InteractiveSticker
-            sticker={STICKERS.ramaCafeColibri}
-            imgClassName="h-20 w-20"
-            bubbleAlign="right"
-            labelHint="Colibrí cafetero"
-          />
+          <InteractiveSticker sticker={STICKERS.buesacoChachagui} imgClassName="h-20 w-20" bubbleAlign="left" labelHint="Buesaco y Chachagüí" />
+          <InteractiveSticker sticker={STICKERS.tablonMesas} imgClassName="h-20 w-20" bubbleAlign="center" labelHint="El Tablón y Las Mesas" />
+          <InteractiveSticker sticker={STICKERS.papaAbuelaEvelia} imgClassName="h-20 w-20" bubbleAlign="center" labelHint="Con la abuelita Evelia" />
+          <InteractiveSticker sticker={STICKERS.familiaFinca} imgClassName="h-20 w-20" bubbleAlign="center" labelHint="En la finca" />
+          <InteractiveSticker sticker={STICKERS.ramaCafeColibri} imgClassName="h-20 w-20" bubbleAlign="right" labelHint="Colibrí cafetero" />
         </div>
       </div>
     </section>

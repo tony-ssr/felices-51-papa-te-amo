@@ -44,18 +44,17 @@ export function MusicPlayerSection({
         <div className="text-center text-[#FFFDF5]">
           <span className="inline-flex items-center gap-1.5 rounded-full border-2 border-[#6B4423] bg-[#FFE07D] px-4 py-1 text-xs font-bold uppercase tracking-wider text-[#4A2C16]">
             <Music className="h-3.5 w-3.5" />
-            29 Canciones Dedicadas Para Ti
+            29 Canciones Para Ti
           </span>
           <h2 className="mt-3 font-display text-3xl font-bold text-[#FFFDF5] drop-shadow sm:text-5xl">
-            Tu Banda Sonora de 51 Años
+            Tu Serenata de 51 Años, Pa
           </h2>
           <p className="mx-auto mt-2 max-w-2xl text-sm font-semibold text-[#FFF5CC] sm:text-base">
-            Cada canción del 1 al 29 fue elegida pensando en ti. Este reproductor y el
-            mini-disco de la esquina inferior izquierda funcionan juntos al mismo tiempo.
+            Del 1 al 29, cada canción te dice cuánto te quiero. Pon la que te provoque y
+            manéjala también desde el disquito de la esquina izquierda.
           </p>
         </div>
 
-        {/* Tarjeta de canción sonando actualmente */}
         <div className="kawaii-card mt-8 flex flex-col items-center justify-between gap-5 rounded-[2rem] bg-[#FFFDF5]/96 p-5 sm:flex-row sm:p-6">
           <div className="flex items-center gap-4">
             <div className="relative shrink-0">
@@ -76,7 +75,7 @@ export function MusicPlayerSection({
             <div className="min-w-0">
               <span className="inline-flex items-center gap-1 rounded-full bg-[#EBF8F0] px-2.5 py-0.5 text-[11px] font-bold text-[#2E7D52]">
                 <Volume2 className="h-3 w-3" />
-                Pista {activeSong.id} de {SONGS.length} ·{" "}
+                Canción {activeSong.id} de {SONGS.length} ·{" "}
                 {isPlaying ? "Sonando ahora" : "En pausa"}
               </span>
               <h3 className="mt-1 font-display text-xl font-bold text-[#4A2C16] sm:text-2xl">
@@ -98,7 +97,7 @@ export function MusicPlayerSection({
               className="kawaii-btn inline-flex cursor-pointer items-center gap-1.5 rounded-full bg-[#FFF5CC] px-4 py-2.5 text-xs font-bold text-[#4A2C16]"
             >
               <Shuffle className="h-4 w-4" />
-              Aleatoria
+              Al azar
             </button>
             <button
               type="button"
@@ -113,14 +112,13 @@ export function MusicPlayerSection({
               ) : (
                 <>
                   <Play className="h-4 w-4 fill-current" />
-                  Reproducir
+                  ¡Que suene!
                 </>
               )}
             </button>
           </div>
         </div>
 
-        {/* Lista de las 29 canciones con portadas */}
         <div className="mt-8 grid grid-cols-1 gap-3.5 sm:grid-cols-2 lg:grid-cols-3">
           {SONGS.map((song, idx) => {
             const selected = idx === currentSongIndex;
@@ -173,23 +171,11 @@ export function MusicPlayerSection({
           })}
         </div>
 
-        {/* Stickers musicales */}
         <div className="mt-10 flex flex-wrap items-center justify-center gap-6">
-          <InteractiveSticker
-            sticker={STICKERS.papaMusica}
-            imgClassName="h-24 w-20"
-            bubbleAlign="left"
-          />
-          <InteractiveSticker
-            sticker={STICKERS.discoVinilo}
-            imgClassName="h-20 w-20"
-            bubbleAlign="center"
-          />
-          <InteractiveSticker
-            sticker={STICKERS.papaMamaCafe}
-            imgClassName="h-22 w-22"
-            bubbleAlign="right"
-          />
+          <InteractiveSticker sticker={STICKERS.papaMusica} imgClassName="h-24 w-20" bubbleAlign="left" />
+          <InteractiveSticker sticker={STICKERS.discoVinilo} imgClassName="h-20 w-20" bubbleAlign="center" />
+          <InteractiveSticker sticker={STICKERS.papaMamaCafe} imgClassName="h-22 w-22" bubbleAlign="center" />
+          <InteractiveSticker sticker={STICKERS.papaMamaAbrazo} imgClassName="h-22 w-22" bubbleAlign="right" />
         </div>
       </div>
     </section>

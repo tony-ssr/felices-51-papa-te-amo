@@ -45,6 +45,16 @@ const BUDDIES: RoamingBuddy[] = [
     sizeClass: "h-14 w-14 sm:h-16 sm:w-16",
     desktopOnly: true,
   },
+  {
+    id: "roam-aurora",
+    sticker: STICKERS.auroraGatita,
+    startPct: 78,
+    endPct: 90,
+    topPx: 102,
+    durationSec: 15,
+    sizeClass: "h-14 w-14 sm:h-16 sm:w-16",
+    desktopOnly: true,
+  },
 ];
 
 function RoamingCompanion({ buddy }: { buddy: RoamingBuddy }) {

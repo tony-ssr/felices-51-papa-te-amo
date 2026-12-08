@@ -5,7 +5,6 @@ import { AnimatedScenicBackground } from "./AnimatedScenicBackground";
 import { InteractiveSticker } from "./InteractiveSticker";
 import { STICKERS } from "../data/stickers";
 
-// Fecha de nacimiento exacta: 11 de diciembre de 1975 (hora Colombia UTC-5)
 const BIRTH_DATE = new Date("1975-12-11T00:00:00-05:00");
 const BIRTHDAY_51 = new Date("2026-12-11T00:00:00-05:00");
 
@@ -59,7 +58,6 @@ export function HeroCounterSection() {
     return () => window.clearInterval(id);
   }, []);
 
-  // Barra animada de 0 a 11 meses (si ya cumplió los 51 muestra 11/11 completos de su año 50 -> 51)
   const barMonths = age.reached51 ? 11 : Math.min(11, age.months);
   const barPercent = (barMonths / 11) * 100;
 
@@ -86,7 +84,7 @@ export function HeroCounterSection() {
 
       <div className="relative z-10 mx-auto max-w-6xl">
         <div className="grid items-center gap-8 lg:grid-cols-12">
-          {/* Columna izquierda: Foto principal de papá + stickers */}
+          {/* Foto principal + stickers */}
           <motion.div
             initial={{ opacity: 0, x: -24 }}
             animate={{ opacity: 1, x: 0 }}
@@ -113,27 +111,15 @@ export function HeroCounterSection() {
               </div>
             </div>
 
-            {/* Stickers alrededor de la foto */}
             <div className="mt-4 flex flex-wrap items-center justify-center gap-3">
-              <InteractiveSticker
-                sticker={STICKERS.papaCafetero}
-                imgClassName="h-20 w-16"
-                bubbleAlign="left"
-              />
-              <InteractiveSticker
-                sticker={STICKERS.papaSuperheroe}
-                imgClassName="h-20 w-20"
-                bubbleAlign="center"
-              />
-              <InteractiveSticker
-                sticker={STICKERS.mascotasFamilia}
-                imgClassName="h-20 w-24"
-                bubbleAlign="right"
-              />
+              <InteractiveSticker sticker={STICKERS.papaCafetero} imgClassName="h-20 w-16" bubbleAlign="left" />
+              <InteractiveSticker sticker={STICKERS.papaSuperheroe} imgClassName="h-20 w-20" bubbleAlign="center" />
+              <InteractiveSticker sticker={STICKERS.papaRafaLuna} imgClassName="h-20 w-20" bubbleAlign="center" />
+              <InteractiveSticker sticker={STICKERS.papaBlueAurora} imgClassName="h-20 w-20" bubbleAlign="right" />
             </div>
           </motion.div>
 
-          {/* Columna derecha: Título + Contador en vivo + Barra 0 a 11 meses */}
+          {/* Contador en vivo + barra de 0 a 11 meses */}
           <motion.div
             initial={{ opacity: 0, x: 24 }}
             animate={{ opacity: 1, x: 0 }}
@@ -144,26 +130,25 @@ export function HeroCounterSection() {
               <div className="flex flex-wrap items-center justify-between gap-2">
                 <span className="inline-flex items-center gap-1.5 rounded-full border-2 border-[#6B4423] bg-[#FFE07D] px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-[#4A2C16]">
                   <Cake className="h-3.5 w-3.5 text-[#D9534F]" />
-                  ¡Feliz Cumpleaños, Papá!
+                  ¡Feliz Cumpleaños, Pa!
                 </span>
                 <span className="inline-flex items-center gap-1 rounded-full border border-[#2E7D52] bg-[#EBF8F0] px-3 py-1 text-xs font-bold text-[#2E7D52]">
                   <CalendarHeart className="h-3.5 w-3.5" />
                   {age.reached51
-                    ? "¡51 años cumplidos hoy!"
-                    : `Faltan ${age.daysTo51} días para tus 51`}
+                    ? "¡Ya llegaste a tus 51 años!"
+                    : `A solo ${age.daysTo51} días de tus 51`}
                 </span>
               </div>
 
               <h1 className="mt-4 font-display text-3xl font-bold leading-tight text-[#4A2C16] sm:text-5xl">
-                51 años sembrando amor y ejemplo
+                51 años dándonos el mejor ejemplo de vida
               </h1>
 
               <p className="mt-2 text-sm font-semibold leading-relaxed text-[#5C3A21] sm:text-base">
-                Naciste el 11 de diciembre de 1975 en Juanambú, Buesaco. Aquí corre en
-                tiempo real cada instante de tu vida admirable:
+                Desde aquel 11 de diciembre de 1975 en que naciste en Juanambú, mira todo
+                el tiempo tan bonito que llevas alegrándonos la existencia:
               </p>
 
-              {/* Tarjetas de tiempo en vivo */}
               <div className="mt-5 grid grid-cols-3 gap-2.5 sm:grid-cols-6">
                 {counterUnits.map((unit) => (
                   <div
@@ -180,14 +165,13 @@ export function HeroCounterSection() {
                 ))}
               </div>
 
-              {/* Barra animada de 0 a 11 meses */}
               <div className="mt-6 rounded-2xl border-2 border-[#6B4423] bg-[#FFF8E6] p-4">
                 <div className="flex flex-wrap items-center justify-between gap-2 text-xs font-bold text-[#4A2C16] sm:text-sm">
                   <span className="inline-flex items-center gap-1.5">
                     <Sparkles className="h-4 w-4 text-[#D9534F]" />
-                    Camino del año 50 al 51 (0 a 11 meses)
+                    Tu vuelta al sol rumbo al 51 (0 a 11 meses)
                   </span>
-                  <span className="rounded-full bg-[#FFE07D] px-2.5 py-0.5 text-xs border border-[#6B4423]">
+                  <span className="rounded-full border border-[#6B4423] bg-[#FFE07D] px-2.5 py-0.5 text-xs">
                     {barMonths} / 11 meses
                   </span>
                 </div>
@@ -205,10 +189,7 @@ export function HeroCounterSection() {
 
                 <div className="mt-2 flex justify-between text-[10px] font-bold text-[#8B572A] sm:text-xs">
                   {[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11].map((m) => (
-                    <span
-                      key={m}
-                      className={m <= barMonths ? "text-[#2E7D52]" : "opacity-55"}
-                    >
+                    <span key={m} className={m <= barMonths ? "text-[#2E7D52]" : "opacity-55"}>
                       {m}
                     </span>
                   ))}
@@ -216,33 +197,17 @@ export function HeroCounterSection() {
                 </div>
 
                 <p className="mt-2 text-center text-xs font-semibold text-[#6B4423]">
-                  Llevas <strong className="text-[#2E7D52]">{age.totalDays.toLocaleString("es-CO")}</strong> días
-                  dejando huella bonita en la vida de tu familia.
+                  Ya son <strong className="text-[#2E7D52]">{age.totalDays.toLocaleString("es-CO")}</strong> días
+                  haciendo de nuestra casa el lugar más feliz, pa.
                 </p>
               </div>
 
-              {/* Stickers adicionales de la familia */}
               <div className="mt-5 flex flex-wrap items-center justify-around gap-3 pt-1">
-                <InteractiveSticker
-                  sticker={STICKERS.papaCumple51}
-                  imgClassName="h-16 w-14 sm:h-20 sm:w-16"
-                  bubbleAlign="left"
-                />
-                <InteractiveSticker
-                  sticker={STICKERS.mamaYSara}
-                  imgClassName="h-16 w-16 sm:h-20 sm:w-20"
-                  bubbleAlign="center"
-                />
-                <InteractiveSticker
-                  sticker={STICKERS.papaHijoCafe}
-                  imgClassName="h-16 w-16 sm:h-20 sm:w-20"
-                  bubbleAlign="center"
-                />
-                <InteractiveSticker
-                  sticker={STICKERS.tazaSombrero}
-                  imgClassName="h-16 w-14 sm:h-20 sm:w-16"
-                  bubbleAlign="right"
-                />
+                <InteractiveSticker sticker={STICKERS.papaCumple51} imgClassName="h-16 w-14 sm:h-20 sm:w-16" bubbleAlign="left" />
+                <InteractiveSticker sticker={STICKERS.mamaMaricel} imgClassName="h-16 w-16 sm:h-20 sm:w-20" bubbleAlign="center" />
+                <InteractiveSticker sticker={STICKERS.saraSaludando} imgClassName="h-16 w-16 sm:h-20 sm:w-20" bubbleAlign="center" />
+                <InteractiveSticker sticker={STICKERS.papaHijoCafe} imgClassName="h-16 w-16 sm:h-20 sm:w-20" bubbleAlign="center" />
+                <InteractiveSticker sticker={STICKERS.tazaSombrero} imgClassName="h-16 w-14 sm:h-20 sm:w-16" bubbleAlign="right" />
               </div>
             </div>
           </motion.div>

@@ -28,10 +28,11 @@ export function BirthdayLetterSection() {
             De Tu Hijo Para Ti
           </span>
           <h2 className="mt-3 font-display text-3xl font-bold text-[#4A2C16] sm:text-5xl">
-            Carta de Cumpleaños para Mi Papá
+            Esta Carta Es Para Ti, Papá
           </h2>
           <p className="mx-auto mt-2 max-w-xl text-sm font-semibold text-[#5C3A21]">
-            Escrita desde el fondo de mi corazón para celebrar tus 51 años.
+            Todo lo que a veces me guardo en el pecho pero que hoy quiero decirte bien
+            claro, viejo lindo.
           </p>
 
           <div className="mt-4">
@@ -43,12 +44,12 @@ export function BirthdayLetterSection() {
               {opened ? (
                 <>
                   <Mail className="h-4 w-4" />
-                  Doblar el sobre
+                  Guardar un momento en el sobre
                 </>
               ) : (
                 <>
                   <MailOpen className="h-4 w-4" />
-                  Abrir la carta
+                  Volver a abrir la carta
                 </>
               )}
             </button>
@@ -62,7 +63,6 @@ export function BirthdayLetterSection() {
             transition={{ duration: 0.45 }}
             className="kawaii-card bg-paper-letter relative mt-8 rounded-[2.2rem] p-6 sm:p-10 md:p-12"
           >
-            {/* Sello postal decorativo */}
             <div className="mb-6 flex flex-wrap items-center justify-between gap-4 border-b-2 border-dashed border-[#C49A6C] pb-4">
               <div>
                 <p className="text-xs font-bold uppercase tracking-wider text-[#8B572A]">
@@ -74,7 +74,7 @@ export function BirthdayLetterSection() {
               </div>
               <InteractiveSticker
                 sticker={STICKERS.hijoAntony}
-                imgClassName="h-20 w-20"
+                imgClassName="h-20 w-18"
                 bubbleAlign="right"
                 bubblePosition="bottom"
               />
@@ -97,16 +97,9 @@ export function BirthdayLetterSection() {
               </div>
 
               <div className="flex items-center gap-4">
-                <InteractiveSticker
-                  sticker={STICKERS.papaHijoAbrazo}
-                  imgClassName="h-20 w-16"
-                  bubbleAlign="center"
-                />
-                <InteractiveSticker
-                  sticker={STICKERS.familiaCelebracion}
-                  imgClassName="h-20 w-24"
-                  bubbleAlign="right"
-                />
+                <InteractiveSticker sticker={STICKERS.papaHijoAbrazo} imgClassName="h-20 w-16" bubbleAlign="center" />
+                <InteractiveSticker sticker={STICKERS.abuelaEvelia} imgClassName="h-20 w-20" bubbleAlign="center" />
+                <InteractiveSticker sticker={STICKERS.familiaCelebracion} imgClassName="h-20 w-24" bubbleAlign="right" />
               </div>
             </div>
           </motion.article>
@@ -120,7 +113,7 @@ export function BirthdayLetterSection() {
           >
             <Mail className="h-14 w-14 text-[#D9534F]" />
             <p className="font-display text-2xl font-bold text-[#4A2C16]">
-              Tienes una carta cerrada para ti, papá
+              Aquí te espera tu carta de cumpleaños, pa
             </p>
             <span className="kawaii-btn rounded-full bg-[#FFE07D] px-5 py-2 text-sm font-bold text-[#4A2C16]">
               Toca aquí para leerla

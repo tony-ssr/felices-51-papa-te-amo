@@ -35,15 +35,14 @@ export function VideosSection({ onPauseBackgroundMusic }: VideosSectionProps) {
         <div className="text-center">
           <span className="inline-flex items-center gap-1.5 rounded-full border-2 border-[#6B4423] bg-[#EAF6FB] px-4 py-1 text-xs font-bold uppercase tracking-wider text-[#2B607A]">
             <Film className="h-3.5 w-3.5" />
-            Recuerdos en Movimiento
+            Para Volverlos a Vivir
           </span>
           <h2 className="mt-3 font-display text-3xl font-bold text-[#4A2C16] sm:text-5xl">
-            Nuestros Videos Especiales
+            Tres Videos que Guardo Como Oro
           </h2>
           <p className="mx-auto mt-2 max-w-2xl text-sm font-semibold text-[#5C3A21] sm:text-base">
-            Tres grabaciones que guardan nuestra finca, a Rafita y Gary jugando, tu
-            cumpleaños 50 y el homenaje que te hice en 2020. Al abrir un video la música
-            se pausa sola para que lo escuches perfecto.
+            Nuestra finca en Chachagüí con Rafita y Gary, tu cumple 50 el año pasado y el
+            video que te hice en 2020. Apenas le des clic a uno, la música se pausa solita.
           </p>
         </div>
 
@@ -99,45 +98,23 @@ export function VideosSection({ onPauseBackgroundMusic }: VideosSectionProps) {
                   className="kawaii-btn mt-5 inline-flex w-full cursor-pointer items-center justify-center gap-2 rounded-full bg-[#FFE07D] px-4 py-2.5 font-display text-sm font-bold text-[#4A2C16]"
                 >
                   <Play className="h-4 w-4 fill-current" />
-                  Ver video ahora
+                  ¡Dale play al video!
                 </button>
               </div>
             </motion.div>
           ))}
         </div>
 
-        <div className="mt-10 flex flex-wrap items-center justify-center gap-6">
-          <InteractiveSticker
-            sticker={STICKERS.lagunaCocha}
-            imgClassName="h-20 w-20"
-            bubbleAlign="left"
-            labelHint="Laguna de la Cocha"
-          />
-          <InteractiveSticker
-            sticker={STICKERS.rafaBlanco}
-            imgClassName="h-20 w-20"
-            bubbleAlign="center"
-            labelHint="Rafa (mi Tito)"
-          />
-          <InteractiveSticker
-            sticker={STICKERS.lunaPerrita}
-            imgClassName="h-20 w-20"
-            bubbleAlign="center"
-            labelHint="Luna"
-          />
-          <InteractiveSticker
-            sticker={STICKERS.papaFinca}
-            imgClassName="h-20 w-18"
-            bubbleAlign="right"
-            labelHint="Papá en Chachagüí"
-          />
+        <div className="mt-10 flex flex-wrap items-center justify-center gap-5">
+          <InteractiveSticker sticker={STICKERS.lagunaCocha} imgClassName="h-20 w-20" bubbleAlign="left" labelHint="Laguna de la Cocha" />
+          <InteractiveSticker sticker={STICKERS.rafaBlanco} imgClassName="h-20 w-20" bubbleAlign="center" labelHint="Rafa (mi Tito)" />
+          <InteractiveSticker sticker={STICKERS.lunaPerrita} imgClassName="h-20 w-20" bubbleAlign="center" labelHint="Luna" />
+          <InteractiveSticker sticker={STICKERS.blueGatito} imgClassName="h-20 w-20" bubbleAlign="center" labelHint="Blue" />
+          <InteractiveSticker sticker={STICKERS.papaFinca} imgClassName="h-20 w-18" bubbleAlign="right" labelHint="Papá en Chachagüí" />
         </div>
       </div>
 
-      <VideoPlayerModal
-        video={activeVideo}
-        onClose={() => setActiveVideo(null)}
-      />
+      <VideoPlayerModal video={activeVideo} onClose={() => setActiveVideo(null)} />
     </section>
   );
 }

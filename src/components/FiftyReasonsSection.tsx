@@ -69,14 +69,15 @@ export function FiftyReasonsSection() {
         <div className="text-center">
           <span className="inline-flex items-center gap-1.5 rounded-full border-2 border-[#6B4423] bg-[#FFE07D] px-4 py-1 text-xs font-bold uppercase tracking-wider text-[#4A2C16]">
             <Heart className="h-3.5 w-3.5 fill-[#D9534F] text-[#D9534F]" />
-            50 Motivos Reales (y me faltan miles más)
+            50 Motivos (y me quedo re corto)
           </span>
           <h2 className="mt-3 font-display text-3xl font-bold text-[#4A2C16] sm:text-5xl">
-            50 Razones Por Las Que Te Amo, Papá
+            50 Razones Por Las Que Te Amo, Pa
           </h2>
           <p className="mx-auto mt-2 max-w-2xl text-sm font-semibold text-[#5C3A21] sm:text-base">
-            Cada una nace de lo que eres: tu rectitud, tu humildad, tus manos
-            trabajadoras, tu sabiduría y ese corazón gigante que nunca nos falla.
+            Me harían falta páginas enteras para decirte todo lo que admiro de ti, pero
+            aquí van 50 cosas bien nuestras por las que me siento el hijo más orgulloso del
+            mundo.
           </p>
 
           <div className="mt-6 flex justify-center">
@@ -86,12 +87,11 @@ export function FiftyReasonsSection() {
               className="kawaii-btn inline-flex cursor-pointer items-center gap-2 rounded-full bg-[#FAD0D8] px-6 py-3 font-display text-sm font-bold text-[#4A2C16] sm:text-base"
             >
               <Sparkles className="h-4 w-4 text-[#D9534F]" />
-              Sacar una razón sorpresa al azar
+              ¡Sácate una razón sorpresa al azar!
             </button>
           </div>
         </div>
 
-        {/* Tarjeta destacada al azar */}
         <AnimatePresence mode="wait">
           {featuredReason && (
             <motion.div
@@ -118,7 +118,6 @@ export function FiftyReasonsSection() {
           )}
         </AnimatePresence>
 
-        {/* Filtros y búsqueda */}
         <div className="mt-8 flex flex-col gap-4">
           <div className="flex flex-wrap items-center justify-center gap-2">
             {REASON_CATEGORIES.map((cat) => {
@@ -146,13 +145,12 @@ export function FiftyReasonsSection() {
               type="search"
               value={search}
               onChange={(e) => setSearch(e.target.value)}
-              placeholder="Buscar una razón o número (ej. 15, café, humildad)..."
+              placeholder="Busca por palabra o número (ej. 15, café, humildad)..."
               className="w-full bg-transparent text-sm font-semibold text-[#4A2C16] placeholder-[#9C6B3B] focus:outline-none"
             />
           </div>
         </div>
 
-        {/* Grilla de razones */}
         <div className="mt-8 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {visibleReasons.map((reason, idx) => (
             <motion.div
@@ -192,37 +190,17 @@ export function FiftyReasonsSection() {
             >
               {showAll
                 ? "Ver menos razones"
-                : `Desplegar las ${filtered.length} razones completas`}
+                : `Leer todas las ${filtered.length} razones completas`}
             </button>
           </div>
         )}
 
-        {/* Pines de Nariño y fauna */}
-        <div className="mt-10 flex flex-wrap items-center justify-center gap-6">
-          <InteractiveSticker
-            sticker={STICKERS.santuarioLajas}
-            imgClassName="h-20 w-20"
-            bubbleAlign="left"
-            labelHint="Las Lajas"
-          />
-          <InteractiveSticker
-            sticker={STICKERS.cuyNarinense}
-            imgClassName="h-20 w-20"
-            bubbleAlign="center"
-            labelHint="Cuy andino"
-          />
-          <InteractiveSticker
-            sticker={STICKERS.gallinaPollitos}
-            imgClassName="h-20 w-20"
-            bubbleAlign="center"
-            labelHint="La finca"
-          />
-          <InteractiveSticker
-            sticker={STICKERS.floraAndina}
-            imgClassName="h-20 w-20"
-            bubbleAlign="right"
-            labelHint="Orquídea"
-          />
+        <div className="mt-10 flex flex-wrap items-center justify-center gap-5">
+          <InteractiveSticker sticker={STICKERS.santuarioLajas} imgClassName="h-20 w-20" bubbleAlign="left" labelHint="Las Lajas" />
+          <InteractiveSticker sticker={STICKERS.cuyNarinense} imgClassName="h-20 w-20" bubbleAlign="center" labelHint="Cuy andino" />
+          <InteractiveSticker sticker={STICKERS.gallinaPollitos} imgClassName="h-20 w-20" bubbleAlign="center" labelHint="La finca" />
+          <InteractiveSticker sticker={STICKERS.papaSaraOrgullo} imgClassName="h-20 w-20" bubbleAlign="center" labelHint="Orgullo con Sara" />
+          <InteractiveSticker sticker={STICKERS.floraAndina} imgClassName="h-20 w-20" bubbleAlign="right" labelHint="Orquídea" />
         </div>
       </div>
     </section>

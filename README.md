@@ -14,7 +14,7 @@ Página web interactiva creada por **Antony Stiven Salcedo Rodríguez** como reg
 - **Fondos animados del campo nariñense:** 8 paisajes distintos (Juanambú, cafetales, manantial y bosque andino, Puente de Juanambú, Laguna de la Cocha, Santuario de Las Lajas, atardecer y noche en el cañón) con movimiento continuo, neblina, reflejos de agua y luciérnagas.
 - **Historia familiar y 97 fotografías organizadas:** Línea de tiempo de 8 capítulos, carrusel automático cada 5 segundos, filtros por 11 categorías, búsqueda, enfoque automático a los rostros y visor completo (lightbox).
 - **3 videos familiares con póster:** Recuerdos de la finca en Chachagüí con Rafita y Gary, el cumpleaños 50 y el homenaje del Día del Padre 2020 (pausan automáticamente la música de fondo al reproducirse).
-- **50 razones y carta de cumpleaños:** Tarjetas filtrables con botón sorpresa, carta manuscrita en papel rayado y 36 stickers interactivos de la familia, mascotas (Rafa, Luna, Blue y Aurora) y símbolos de Nariño que responden al tacto con diálogos propios.
+- **50 razones y carta de cumpleaños:** Tarjetas filtrables con botón sorpresa, carta escrita de hijo a papá en papel rayado y 48 stickers ilustrados en `.webp` transparente (familia, abuelita Evelia, mascotas Rafa, Luna, Blue y Aurora, y símbolos de Nariño) que responden al tacto con diálogos propios.
 - **Reproductor dual sincronizado:** Lista completa de 29 canciones con portadas y mini reproductor flotante inferior izquierdo, más botón rápido para volver arriba en la esquina inferior derecha.
 
 ---
@@ -32,7 +32,7 @@ Página web interactiva creada por **Antony Stiven Salcedo Rodríguez** como reg
 ```text
 Proyecto pagina/
 ├── public/
-│   ├── chibis/        # 36 stickers interactivos (20 WebP transparentes + 16 SVG)
+│   ├── chibis/        # 48 stickers ilustrados en WebP transparente (cero SVG)
 │   ├── fondos/        # 8 paisajes de Nariño optimizados en WebP
 │   ├── fotos/         # 97 fotografías familiares renombradas en 11 categorías
 │   ├── icono/         # Favicon y Apple Touch Icon personalizados

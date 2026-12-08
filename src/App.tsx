@@ -22,7 +22,6 @@ export function App() {
   const [seasonMode, setSeasonMode] = useState<SeasonMode>("auto");
   const [stickersVisible, setStickersVisible] = useState(true);
 
-  // Estado compartido del reproductor de música
   const [currentSongIndex, setCurrentSongIndex] = useState(0);
   const [isPlaying, setIsPlaying] = useState(false);
   const [currentTime, setCurrentTime] = useState(0);
@@ -116,7 +115,6 @@ export function App() {
 
   return (
     <div className="relative min-h-screen overflow-x-clip bg-[#FFFDF5] text-[#4A2C16]">
-      {/* Único elemento de audio global para sincronía perfecta */}
       <audio
         ref={audioRef}
         src={currentSong.src}
@@ -162,9 +160,9 @@ export function App() {
                 variant="diagonal-left"
                 palette="cafetal"
                 messages={[
-                  "☕ Felices 51 años al mejor papá del mundo",
-                  "🌄 Orgullo de Juanambú, Buesaco y Chachagüí",
-                  "💛 Gracias por enseñarnos a ser rectos y humildes",
+                  "☕ ¡Felices 51 años al mejor papá del planeta!",
+                  "🌄 Orgullo puro de Juanambú, Buesaco y Chachagüí",
+                  "💛 Gracias por enseñarnos a caminar derechos y humildes, pa",
                   "🎉 11 de diciembre de 1975 al 11 de diciembre de 2026",
                 ]}
               />
@@ -176,10 +174,10 @@ export function App() {
                 palette="oro"
                 reverse
                 messages={[
-                  "📸 Cada foto guarda un abrazo que nunca olvidamos",
-                  "🐾 Rafa el blanquito, Luna, Blue y Aurora también te celebran",
-                  "🎓 Tus madrugadas se convirtieron en nuestros sueños cumplidos",
-                  "🌿 Eres mi papá, mi amigo y mi héroe",
+                  "📸 Cada foto aquí guarda risas y abrazos nuestros",
+                  "🐾 El Rafa blanquito, la Luna, el Blue y la Aurora también te celebran",
+                  "🎓 Tus madrugadas nos dieron el título y las metas cumplidas",
+                  "🌿 Eres mi papá, mi amigo y mi héroe de verdad",
                 ]}
               />
 
@@ -190,9 +188,9 @@ export function App() {
                 palette="laguna"
                 messages={[
                   "🎬 Nuestros videos en la finca y en tu cumple 50",
-                  "🌊 Como la Laguna de la Cocha, así de profunda es tu sabiduría",
-                  "☕ Un tinto contigo siempre sabe a hogar",
-                  "💛 Te amo con todo mi corazón, viejo lindo",
+                  "🌊 Qué linda nuestra tierra nariñense desde Juanambú hasta La Cocha",
+                  "☕ Un tinto contigo en el corredor sabe a gloria, viejo",
+                  "💛 Te amo con todo el corazón, pa",
                 ]}
               />
 
@@ -203,10 +201,10 @@ export function App() {
                 palette="atardecer"
                 reverse
                 messages={[
-                  "✨ 50 razones que se quedan cortas para lo mucho que te amo",
-                  "⛪ Bendiciones para ti desde Las Lajas hasta Chachagüí",
-                  "💪 Un hombre luchador que nunca nos dejó solos",
-                  "🤝 Para ti todos somos iguales, gracias por esa enseñanza",
+                  "✨ 50 razones bien sentidas (y me quedo corto contigo)",
+                  "⛪ Que Dios y la vida nos te cuiden sanito muchísimos años",
+                  "💪 Un hombre luchador que siempre está firme con su hogar",
+                  "🤝 Para ti todos valemos lo mismo, gracias por esa lección",
                 ]}
               />
 
@@ -216,10 +214,10 @@ export function App() {
                 variant="straight"
                 palette="cafetal"
                 messages={[
-                  "💌 Una carta escrita de tu hijo mayor para ti",
-                  "🌱 Lo que sembraste con trabajo hoy florece en orgullo",
-                  "🙏 Que Dios y la vida te cuiden muchos años más a nuestro lado",
-                  "☕ Felices 51 años, Antony Nativel Salcedo Chávez",
+                  "💌 Una carta escrita desde el alma de tu hijo mayor",
+                  "🌱 Todo el amor que sembraste hoy florece en nuestra casa",
+                  "🙏 Ojalá nunca me faltes ni nos faltes a nosotros, papá",
+                  "☕ ¡Felices 51 años, Antony Nativel!",
                 ]}
               />
 
@@ -230,9 +228,9 @@ export function App() {
                 palette="oro"
                 reverse
                 messages={[
-                  "🎵 29 canciones dedicadas del 1 al 29 con todo mi cariño",
-                  "🎸 Súbele al volumen que hoy celebramos tu vida",
-                  "💛 De Antony Stiven, Maricel, Sara Sofía y la abuelita Evelia",
+                  "🎵 29 canciones del 1 al 29 puestas con todo mi cariño",
+                  "🎸 Súbele al volumen que hoy celebramos tus 51, viejo hermoso",
+                  "💛 De Antony Stiven, Maricel, la Sara y la abuelita Evelia",
                   "🎂 ¡Feliz cumpleaños número 51, papá!",
                 ]}
               />

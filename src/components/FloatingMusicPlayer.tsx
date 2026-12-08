@@ -260,7 +260,7 @@ export function FloatingMusicPlayer({
         >
           <div className="relative h-11 w-11 shrink-0 sm:h-12 sm:w-12">
             <img
-              src="/chibis/sticker-disco-vinilo-cafe.svg"
+              src="/chibis/sticker-disco-vinilo-cafe.webp"
               alt="Disco giratorio de café"
               className={`h-full w-full rounded-full object-contain ${
                 isPlaying ? "animate-spin-vinyl" : "animate-spin-vinyl-paused"

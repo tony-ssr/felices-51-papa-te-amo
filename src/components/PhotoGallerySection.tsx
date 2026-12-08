@@ -22,10 +22,7 @@ export function PhotoGallerySection() {
   const [activePhoto, setActivePhoto] = useState<PhotoItem | null>(null);
   const swiperRef = useRef<SwiperInstance | null>(null);
 
-  const featuredPhotos = useMemo(
-    () => PHOTOS.filter((p) => p.featured),
-    []
-  );
+  const featuredPhotos = useMemo(() => PHOTOS.filter((p) => p.featured), []);
 
   const filteredPhotos = useMemo(() => {
     const q = query.trim().toLowerCase();
@@ -86,11 +83,11 @@ export function PhotoGallerySection() {
             97 Recuerdos Reales
           </span>
           <h2 className="mt-3 font-display text-3xl font-bold text-[#4A2C16] sm:text-5xl">
-            Álbum de Nuestros Mejores Momentos
+            Nuestras Fotos Más Bonitas, Pa
           </h2>
           <p className="mx-auto mt-2 max-w-2xl text-sm font-semibold text-[#5C3A21] sm:text-base">
-            Cada fotografía cuenta un pedazo de nuestra vida juntos. Toca cualquier carta
-            para abrir el recuerdo completo.
+            Mira todas estas alegrías que hemos vivido juntos. Toca cualquier postal para
+            abrirla en grande y leer el recuerdo completo.
           </p>
         </div>
 
@@ -99,7 +96,7 @@ export function PhotoGallerySection() {
           <div className="mb-4 flex flex-wrap items-center justify-between gap-2">
             <span className="inline-flex items-center gap-1.5 font-display text-sm font-bold text-[#4A2C16] sm:text-base">
               <Sparkles className="h-4 w-4 text-[#D9534F]" />
-              Carrusel Automático (cambia cada 5 segundos)
+              Carrusel de Recuerdos (cambia solito cada 5 segundos)
             </span>
             <button
               type="button"
@@ -114,7 +111,7 @@ export function PhotoGallerySection() {
               ) : (
                 <>
                   <Play className="h-3.5 w-3.5" />
-                  Reanudar carrusel
+                  Seguir pasando
                 </>
               )}
             </button>
@@ -198,13 +195,13 @@ export function PhotoGallerySection() {
               type="search"
               value={query}
               onChange={(e) => setQuery(e.target.value)}
-              placeholder="Buscar por persona, lugar, año o recuerdo..."
+              placeholder="Busca por nombre, viaje, año o momento..."
               className="w-full bg-transparent text-sm font-semibold text-[#4A2C16] placeholder-[#9C6B3B] focus:outline-none"
             />
           </div>
         </div>
 
-        {/* Grilla de tarjetas con rostro centrado */}
+        {/* Grilla de fotos */}
         <div className="mt-8 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {visiblePhotos.map((photo) => (
             <button
@@ -239,7 +236,7 @@ export function PhotoGallerySection() {
                   </p>
                 </div>
                 <p className="mt-3 text-[11px] font-bold text-[#8B572A]">
-                  Toca para abrir la foto completa →
+                  Toca para ver la foto completa →
                 </p>
               </div>
             </button>
@@ -249,7 +246,7 @@ export function PhotoGallerySection() {
         {filteredPhotos.length === 0 && (
           <div className="kawaii-card mx-auto mt-8 max-w-md rounded-3xl bg-[#FFFDF5] p-6 text-center">
             <p className="font-display text-lg font-bold text-[#4A2C16]">
-              No encontré fotos con esa búsqueda.
+              No salió ninguna foto con esa búsqueda, pa.
             </p>
             <button
               type="button"
@@ -259,7 +256,7 @@ export function PhotoGallerySection() {
               }}
               className="kawaii-btn mt-3 cursor-pointer rounded-full bg-[#FFE07D] px-4 py-1.5 text-xs font-bold text-[#4A2C16]"
             >
-              Ver todas las 97 fotos
+              Mostrar todas las 97 fotos
             </button>
           </div>
         )}
@@ -272,38 +269,18 @@ export function PhotoGallerySection() {
               className="kawaii-btn cursor-pointer rounded-full bg-[#FFE07D] px-6 py-3 font-display text-sm font-bold text-[#4A2C16]"
             >
               {showAll
-                ? "Mostrar menos fotos"
-                : `Ver todas las ${filteredPhotos.length} fotos del álbum`}
+                ? "Recoger un poquito el álbum"
+                : `Ver todas las ${filteredPhotos.length} fotos de nuestra historia`}
             </button>
           </div>
         )}
 
-        {/* Stickers temáticos del puente y mascotas */}
-        <div className="mt-10 flex flex-wrap items-center justify-center gap-6">
-          <InteractiveSticker
-            sticker={STICKERS.puenteJuanambu}
-            imgClassName="h-20 w-20"
-            bubbleAlign="left"
-            labelHint="Puente de Juanambú"
-          />
-          <InteractiveSticker
-            sticker={STICKERS.papaJoven}
-            imgClassName="h-20 w-16"
-            bubbleAlign="center"
-            labelHint="Papá joven"
-          />
-          <InteractiveSticker
-            sticker={STICKERS.blueYAurora}
-            imgClassName="h-20 w-20"
-            bubbleAlign="center"
-            labelHint="Blue y Aurora"
-          />
-          <InteractiveSticker
-            sticker={STICKERS.carnavalNarino}
-            imgClassName="h-20 w-20"
-            bubbleAlign="right"
-            labelHint="Carnaval"
-          />
+        <div className="mt-10 flex flex-wrap items-center justify-center gap-5">
+          <InteractiveSticker sticker={STICKERS.puenteJuanambu} imgClassName="h-20 w-20" bubbleAlign="left" labelHint="Puente de Juanambú" />
+          <InteractiveSticker sticker={STICKERS.papaEnMoto} imgClassName="h-20 w-20" bubbleAlign="center" labelHint="En moto" />
+          <InteractiveSticker sticker={STICKERS.papaAsado} imgClassName="h-20 w-20" bubbleAlign="center" labelHint="El asador" />
+          <InteractiveSticker sticker={STICKERS.blueYAurora} imgClassName="h-20 w-24" bubbleAlign="center" labelHint="Blue y Aurora" />
+          <InteractiveSticker sticker={STICKERS.carnavalNarino} imgClassName="h-20 w-20" bubbleAlign="right" labelHint="Carnaval" />
         </div>
       </div>
 
