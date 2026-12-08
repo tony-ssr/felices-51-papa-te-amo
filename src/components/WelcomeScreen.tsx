@@ -109,10 +109,11 @@ export function WelcomeScreen({ onEnterMain }: WelcomeScreenProps) {
         </p>
 
         {/* Stickers en móvil */}
-        <div className="mt-5 flex items-center justify-center gap-4 lg:hidden">
-          <InteractiveSticker sticker={STICKERS.papaCafetero} imgClassName="h-16 w-14" bubbleAlign="left" />
-          <InteractiveSticker sticker={STICKERS.torta51} imgClassName="h-16 w-16" bubbleAlign="center" />
-          <InteractiveSticker sticker={STICKERS.mascotasFamilia} imgClassName="h-16 w-20" bubbleAlign="right" />
+        <div className="mt-5 flex flex-wrap items-center justify-center gap-3 lg:hidden">
+          <InteractiveSticker sticker={STICKERS.solMontanas} imgClassName="h-14 w-14" bubbleAlign="left" />
+          <InteractiveSticker sticker={STICKERS.torta51} imgClassName="h-14 w-14" bubbleAlign="center" />
+          <InteractiveSticker sticker={STICKERS.mascotasFamilia} imgClassName="h-14 w-16" bubbleAlign="center" />
+          <InteractiveSticker sticker={STICKERS.papaHijoAbrazo} imgClassName="h-14 w-14" bubbleAlign="right" />
         </div>
 
         <div className="mt-7 flex flex-col items-center gap-3">

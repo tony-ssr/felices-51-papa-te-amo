@@ -9,51 +9,53 @@ interface RoamingBuddy {
   startPct: number;
   endPct: number;
   topPx?: number;
+  mobileTopPx?: number;
   bottomPx?: number;
+  mobileBottomPx?: number;
   durationSec: number;
   sizeClass: string;
-  desktopOnly?: boolean;
 }
 
 const BUDDIES: RoamingBuddy[] = [
   {
     id: "roam-mascotas",
     sticker: STICKERS.mascotasFamilia,
-    startPct: 58,
-    endPct: 76,
+    startPct: 60,
+    endPct: 92,
     bottomPx: 84,
+    mobileBottomPx: 76,
     durationSec: 19,
-    sizeClass: "h-16 w-20 sm:h-20 sm:w-24",
+    sizeClass: "h-12 w-16 sm:h-20 sm:w-24",
   },
   {
     id: "roam-colibri",
     sticker: STICKERS.ramaCafeColibri,
-    startPct: 6,
-    endPct: 22,
+    startPct: 3,
+    endPct: 24,
     topPx: 96,
+    mobileTopPx: 66,
     durationSec: 16,
-    sizeClass: "h-16 w-16 sm:h-20 sm:w-20",
-    desktopOnly: true,
+    sizeClass: "h-12 w-12 sm:h-20 sm:w-20",
   },
   {
     id: "roam-rafa",
     sticker: STICKERS.rafaBlanco,
-    startPct: 36,
-    endPct: 52,
+    startPct: 28,
+    endPct: 58,
     bottomPx: 14,
+    mobileBottomPx: 16,
     durationSec: 17,
-    sizeClass: "h-14 w-14 sm:h-16 sm:w-16",
-    desktopOnly: true,
+    sizeClass: "h-11 w-11 sm:h-16 sm:w-16",
   },
   {
     id: "roam-aurora",
     sticker: STICKERS.auroraGatita,
-    startPct: 78,
-    endPct: 90,
+    startPct: 74,
+    endPct: 96,
     topPx: 102,
+    mobileTopPx: 70,
     durationSec: 15,
-    sizeClass: "h-14 w-14 sm:h-16 sm:w-16",
-    desktopOnly: true,
+    sizeClass: "h-11 w-11 sm:h-16 sm:w-16",
   },
 ];
 
@@ -77,8 +79,32 @@ function RoamingCompanion({ buddy }: { buddy: RoamingBuddy }) {
     return () => window.clearInterval(id);
   }, [buddy.durationSec]);
 
-  const startX = (buddy.startPct / 100) * Math.max(320, winWidth - 96);
-  const endX = (buddy.endPct / 100) * Math.max(320, winWidth - 96);
+  const isMobile = winWidth < 640;
+  const estWidth = isMobile ? 56 : 92;
+  const safeSpan = Math.max(40, winWidth - estWidth - 12);
+  const startX = 6 + (buddy.startPct / 100) * safeSpan;
+  const endX = 6 + (buddy.endPct / 100) * safeSpan;
+  const resolvedTop =
+    buddy.topPx !== undefined
+      ? isMobile && buddy.mobileTopPx !== undefined
+        ? buddy.mobileTopPx
+        : buddy.topPx
+      : undefined;
+  const resolvedBottom =
+    buddy.bottomPx !== undefined
+      ? isMobile && buddy.mobileBottomPx !== undefined
+        ? buddy.mobileBottomPx
+        : buddy.bottomPx
+      : undefined;
+
+  const isTopBuddy = resolvedTop !== undefined;
+  const horizontalBubblePos =
+    buddy.startPct < 30
+      ? "left-0"
+      : buddy.startPct > 60
+        ? "right-0"
+        : "left-1/2 -translate-x-1/2";
+  const verticalBubblePos = isTopBuddy ? "top-full mt-2" : "bottom-full mb-2";
 
   const onTap = (e: React.MouseEvent<HTMLButtonElement>) => {
     const list = buddy.sticker.phrases;
@@ -108,19 +134,19 @@ function RoamingCompanion({ buddy }: { buddy: RoamingBuddy }) {
       style={{
         position: "fixed",
         left: 0,
-        ...(buddy.bottomPx !== undefined ? { bottom: buddy.bottomPx } : {}),
-        ...(buddy.topPx !== undefined ? { top: buddy.topPx } : {}),
+        ...(resolvedBottom !== undefined ? { bottom: resolvedBottom } : {}),
+        ...(resolvedTop !== undefined ? { top: resolvedTop } : {}),
       }}
-      className={`${buddy.desktopOnly ? "hidden lg:block" : "block"} pointer-events-auto z-30`}
+      className="pointer-events-auto z-30 block"
     >
       <div className="relative flex flex-col items-center">
         <AnimatePresence>
           {phrase && (
             <motion.div
-              initial={{ opacity: 0, y: 6, scale: 0.88 }}
+              initial={{ opacity: 0, y: isTopBuddy ? -6 : 6, scale: 0.88 }}
               animate={{ opacity: 1, y: 0, scale: 1 }}
               exit={{ opacity: 0, scale: 0.88 }}
-              className="pointer-events-none absolute bottom-full right-0 mb-2 w-max max-w-[215px] rounded-2xl border-2 border-[#6B4423] bg-[#FFFDF5] px-3 py-1.5 text-center shadow-[0_4px_0_#6B4423]"
+              className={`pointer-events-none absolute ${verticalBubblePos} ${horizontalBubblePos} w-max max-w-[190px] rounded-2xl border-2 border-[#6B4423] bg-[#FFFDF5] px-3 py-1.5 text-center shadow-[0_4px_0_#6B4423] sm:max-w-[215px]`}
             >
               <p className="text-[10px] font-bold uppercase text-[#2E7D52]">
                 {buddy.sticker.name}

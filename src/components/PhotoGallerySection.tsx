@@ -1,6 +1,6 @@
 import { useMemo, useRef, useState } from "react";
 import { Swiper, SwiperSlide } from "swiper/react";
-import { Autoplay, Navigation, Pagination } from "swiper/modules";
+import { Autoplay, Navigation } from "swiper/modules";
 import type { Swiper as SwiperInstance } from "swiper";
 import { Camera, Pause, Play, Search, Sparkles } from "lucide-react";
 import { AnimatedScenicBackground } from "./AnimatedScenicBackground";
@@ -118,13 +118,12 @@ export function PhotoGallerySection() {
           </div>
 
           <Swiper
-            modules={[Autoplay, Navigation, Pagination]}
+            modules={[Autoplay, Navigation]}
             onSwiper={(sw) => {
               swiperRef.current = sw;
             }}
             autoplay={{ delay: 5000, disableOnInteraction: false, pauseOnMouseEnter: true }}
             navigation
-            pagination={{ clickable: true }}
             loop
             spaceBetween={16}
             slidesPerView={1}
@@ -132,7 +131,7 @@ export function PhotoGallerySection() {
               768: { slidesPerView: 2 },
               1100: { slidesPerView: 3 },
             }}
-            className="pb-10"
+            className="pb-2"
           >
             {featuredPhotos.map((photo) => (
               <SwiperSlide key={photo.id}>

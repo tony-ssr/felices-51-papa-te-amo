@@ -36,9 +36,9 @@ export const STORY_CHAPTERS: StoryChapter[] = [
     id: 3,
     badge: "Equipo de Dos",
     date: "Contigo y con Mamá",
-    title: "Un amor bonito con mi mamá Maricel",
+    title: "Un amor bonito con mi mamá",
     description:
-      "Junto a mi mamá Maricel armaste un hogar de verdad. Verlos reír en un paseo al río, gozarse el carnaval en la calle o simplemente compartir un tinto en la casa nos enseñó a nosotros qué es quererse bonito.",
+      "Junto a mi mamá armaste un hogar de verdad. Verlos reír en un paseo al río, gozarse el carnaval en la calle o simplemente compartir un tinto en la casa nos enseñó a nosotros qué es quererse bonito.",
     quote: "Contigo y con mi mamá aprendimos lo que es cuidarse las espaldas siempre.",
     sticker: "/chibis/chibi-papa-y-mama-abrazo.webp",
     accentBg: "bg-[#FFF0F3]",
@@ -49,7 +49,7 @@ export const STORY_CHAPTERS: StoryChapter[] = [
     date: "Papá y Mejor Amigo",
     title: "Crianza a punta de cariño, humildad y verdad",
     description:
-      "Con la Sara y conmigo has sido papá, amigo y alcahueta de los buenos. Nos has consentido muchísimo y nos dejaste grabada tu regla de oro: nunca creerse más que nadie, ni menos que nadie, porque todos somos iguales.",
+      "Con mi hermanita y conmigo has sido papá, amigo y alcahueta de los buenos. Nos has consentido muchísimo y nos dejaste grabada tu regla de oro: nunca creerse más que nadie, ni menos que nadie, porque todos somos iguales.",
     quote: "Más que mi papá, eres mi parcero de vida y mi héroe favorito.",
     sticker: "/chibis/chibi-papa-e-hijo-abrazo.webp",
     accentBg: "bg-[#FFF5CC]",
@@ -71,7 +71,7 @@ export const STORY_CHAPTERS: StoryChapter[] = [
     date: "2019 a 2026",
     title: "Tu sudor convertido en nuestros grados",
     description:
-      "Acompañaste a Sara en su primaria, en sus 15 años y en su grado de bachiller, y celebraste conmigo en Juanambú cuando me gradué de Ingeniero de Sistemas de la Universidad Mariana con toda la familia y la abuelita Evelia ahí.",
+      "Acompañaste a mi hermanita en su primaria, en sus 15 años y en su grado de bachiller, y celebraste conmigo en Juanambú cuando me gradué de Ingeniero de Sistemas de la Universidad Mariana con toda la familia y mi abuelita ahí.",
     quote: "Cuando me alzaste en brazos en mi fiesta de grado casi me sacas las lágrimas, viejo.",
     sticker: "/chibis/chibi-papa-e-hijo-grado.webp",
     accentBg: "bg-[#EAF6FB]",

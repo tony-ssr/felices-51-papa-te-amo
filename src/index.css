@@ -1,7 +1,6 @@
 @import "tailwindcss";
 @import "swiper/css";
 @import "swiper/css/navigation";
-@import "swiper/css/pagination";
 @import "swiper/css/effect-fade";
 
 @theme {
@@ -195,18 +194,6 @@
 .swiper-button-prev::after {
   font-size: 15px !important;
   font-weight: 800;
-}
-
-.swiper-pagination-bullet {
-  background: #8B572A !important;
-  opacity: 0.35 !important;
-}
-
-.swiper-pagination-bullet-active {
-  background: #F4C95D !important;
-  border: 1.5px solid #4A2C16;
-  opacity: 1 !important;
-  transform: scale(1.2);
 }
 
 @media (prefers-reduced-motion: reduce) {
